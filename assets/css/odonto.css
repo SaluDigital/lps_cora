@@ -1,0 +1,47 @@
+/* ===== LP Odontologia — complementos (sem vermelho) ===== */
+.hero--odonto h1{font-size:clamp(2.1rem,4.1vw,3.6rem)}
+.arch__tooth{position:absolute;right:-14px;top:14%;width:64px;height:64px;border-radius:50%;background:#fff;color:var(--petrol);display:grid;place-items:center;box-shadow:0 18px 36px -12px rgba(0,0,0,.5);animation:floaty 5s ease-in-out infinite}
+.arch__tooth .ic{width:30px;height:30px;fill:none;color:var(--sand-2)}
+@keyframes floaty{50%{transform:translateY(-10px)}}
+
+/* dor e urgencias */
+.pain{background:var(--cream);padding:clamp(100px,12vw,170px) 0 clamp(80px,10vw,140px);overflow:hidden}
+.pain .chk__ecg{opacity:.9}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:2rem}
+.pills li{display:inline-flex;align-items:center;gap:.6em;padding:.7em 1.2em;border-radius:999px;border:1px solid rgba(36,70,83,.22);background:rgba(255,255,255,.6);color:var(--petrol);font-size:.92rem;font-weight:400}
+.pills .ic{width:1.2em;height:1.2em;color:var(--sand-2);fill:none}
+.pain__p{color:#3b5560;font-size:1.05rem}
+.pain__p+.pain__p{margin-top:.9rem}
+.chk__panel .btn{margin-top:1.6rem}
+.pain__support{margin-top:.9rem;text-align:center;font-size:.84rem;color:#5b7480}
+
+/* diferencial: lista */
+.duo__list{margin:1.6rem 0 2rem;max-width:560px}
+.duo__list li{display:flex;align-items:center;gap:.9rem;padding:.8rem 0;border-top:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.9)}
+.duo__list li:last-child{border-bottom:1px solid rgba(255,255,255,.16)}
+.duo__list .ck{width:28px;height:28px;flex:none;border-radius:50%;background:var(--sand);color:var(--petrol-3);display:grid;place-items:center}
+.duo__list .ck .ic{width:16px;height:16px;fill:none}
+
+/* profissional (versao clara) */
+.doc--light{background:var(--paper);color:var(--ink)}
+.doc--light h2,.doc--light h3{color:var(--petrol)}
+.doc--light h2 em,.doc--light .doc__reg{color:var(--sand-2)}
+.doc--light .doc__copy>p:not(.eyebrow):not(.doc__reg){color:#3b5560}
+.doc--light .doc__copy>p+p{margin-top:.9rem}
+.doc--light .doc__round{border-color:var(--paper);box-shadow:0 24px 50px -16px rgba(36,70,83,.45)}
+
+/* celula "outros tratamentos" */
+.exam--more{background:var(--cream)}
+.exam--more::before{display:none}
+.exam--more:hover{color:var(--petrol)}
+.exam--more:hover .sv-ic{color:inherit;border-color:rgba(36,70,83,.25)}
+
+@media (max-width:1000px){
+  .arch__tooth{right:-6px}
+  .pills{justify-content:flex-start}
+}
+@media (max-width:640px){
+  .hero--odonto h1{font-size:clamp(1.9rem,8.2vw,2.4rem)}
+  .pills{justify-content:center}
+  .doc--light .doc__copy{text-align:left}
+}
