@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/clinica-cora/", "destination": "/index.html" }
+  ]
+}
