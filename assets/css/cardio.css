@@ -106,8 +106,7 @@
 
 /* estrutura (3 imagens) */
 .bento--c .bento__a{grid-column:span 7;grid-row:span 2}
-.bento--c .bento__b{grid-column:span 5;grid-row:span 1}
-.bento--c .bento__c{grid-column:span 5;grid-row:span 1}
+.bento--c .bento__b{grid-column:span 5;grid-row:span 2}
 
 /* faq */
 .faq{background:var(--paper);padding:clamp(80px,10vw,140px) 0}
@@ -159,7 +158,7 @@ a.fab__btn{text-decoration:none}
   .faq details p{padding-right:0}
   .bento--c{grid-template-columns:repeat(2,1fr)}
   .bento--c .bento__a{grid-column:span 2;grid-row:span 2}
-  .bento--c .bento__b,.bento--c .bento__c{grid-column:span 1;grid-row:span 1}
+  .bento--c .bento__b{grid-column:span 2;grid-row:span 2}
   .why__grid .why__cta{align-items:stretch;text-align:left}
   .chk__ecg{height:70px;top:20px}
 }

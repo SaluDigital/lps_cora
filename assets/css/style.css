@@ -228,6 +228,8 @@ section{position:relative}
 .bento__d{grid-column:span 4}
 .bento__e{grid-column:span 8}
 .bento__d,.bento__e{grid-row:span 1}
+.bento--4{grid-auto-rows:auto}
+.bento--4 .ph{grid-column:span 6;grid-row:auto;aspect-ratio:3/2}
 
 /* ============ CONTATO ============ */
 .contact{background:linear-gradient(170deg,var(--petrol) 0%,var(--petrol-3) 100%);color:#fff;padding:clamp(90px,11vw,150px) 0 clamp(70px,8vw,110px);overflow:hidden}
@@ -308,6 +310,8 @@ section{position:relative}
   .bento__a{grid-column:span 2;grid-row:span 2}
   .bento__b,.bento__c,.bento__d{grid-column:span 1;grid-row:span 1}
   .bento__e{grid-column:span 2}
+  .bento--4{grid-auto-rows:auto}
+  .bento--4 .ph{grid-column:span 1;grid-row:auto;aspect-ratio:1}
   .foot__grid{grid-template-columns:1fr;text-align:center;justify-items:center;gap:26px}
   .foot__grid>div:last-child{justify-self:center;text-align:center}
   .foot img{margin-inline:auto}
