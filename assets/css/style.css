@@ -115,6 +115,10 @@ section{position:relative}
 .ph{position:relative;margin:0;overflow:hidden;background:linear-gradient(145deg,#2f5766,#1b3641);isolation:isolate}
 .ph::after{content:attr(data-label);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.4);z-index:-1}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform 1.2s var(--ease)}
+.ph img[src$="recepcao.jpg"]{object-position:50% 42%}
+.ph img[src$="consultorio-cardio.jpg"],.ph img[src$="consultorio-odonto.jpg"]{object-position:50% 60%}
+.ph--duo img{width:50%}
+.ph--duo img+img{left:50%}
 
 /* faixa */
 .marquee{background:var(--sand);color:var(--petrol-3);overflow:hidden;padding:1.05rem 0;white-space:nowrap}
